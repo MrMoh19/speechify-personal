@@ -133,7 +133,7 @@ Maintained by the weekday morning brief. Each morning: yesterday's email is revi
 ## Done
 
 - [x] 2026-12-01 — Epidemiology Matters: you accepted all edits and moved chapters 1, 2, 3, 4, 8, 10 and 14 to finals (Nov 30); Sandro: "Wonderful." Kerry's comments on chapters 3 and 4 arrived and were judged final
-- [x] 2026-12-01 — Sydney admissions chatbot meeting held on Zoom (Nov 30)
+- [x] 2026-12-01 — Sydney admissions chatbot meeting agreed; Sydney sent the Zoom invite (Nov 30)
 - [x] 2026-12-01 — MPH Education Subcommittee presentation day (Nov 30); Jonesey circulated all course materials and agenda
 - [x] 2026-11-30 — SSM-PH revision RESUBMITTED as SSMPH-D-26-00361R1 (Nov 28) after Sandro read it: "good to go" (Nov 28)
 - [x] 2026-11-30 — PHS1000 end-of-semester grading milestones sent to the teaching team (Nov 29)
