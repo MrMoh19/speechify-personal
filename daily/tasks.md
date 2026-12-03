@@ -22,7 +22,7 @@ Maintained by the weekday morning brief. Each morning: yesterday's email is revi
 - [ ] 1. Epidemiology Matters Chapter 2: sent; Sandro returned it with typographical fixes and notes this morning (Nov 20: style changes work and should carry through; update the dates of examples) — apply the notes
 - [ ] 4. BIG talk MOVED TO FRI DEC 18, 9 AM (Ross and Yi, Nov 18: "he'll need a bit more time"; Amanda takes Friday's slot). Script "A Law Against a Number" (https://claude.ai/artifact/6UwDa9bDmaL4vNAMfDMCSJ) runs 30 min + 5 Q&A. Open: record the demo, clear from-memory facts, confirm survey figures and wording, build 18 slides, screenshots for slides 13-15, read aloud against a clock
 
-### Needs you now (brief, Wed Dec 2)
+### Needs you now (brief, Thu Dec 3)
 - [ ] SSM-PH revision (Digital Environments, SSMPH-D-26-00361): DUE NOV 12 (system updated Oct 21)
 - [ ] ISTSS thank-you notes to Nuha Alshabani and Jaimie Gradus — drafted, paste-ready in `istss-2026-discussant/emails/15-nuha-thankyou.md` and `16-jaimie-thankyou.md` (Nuha's has two brackets only you can fill)
 - [ ] PHS1000 Thu Oct 22 has no guest (Saffiyah Poole out; she thanked you Oct 19) — session plan with Ans
@@ -73,16 +73,17 @@ Maintained by the weekday morning brief. Each morning: yesterday's email is revi
 - [ ] PLOS MH: required reviews in for PMEN-D-26-00244R1 (Togo leprosy, Nov 14; another review completed and required number received again Nov 20) — decision due; invitation to handle PMEN-D-26-00612 (Nov 16); revised PMEN-D-26-00321R1 assigned for review (Nov 16)
 - [ ] PLOS MH: you agreed to handle 00612 and 00542 (Nov 19); four reviewers have now declined 00542 (Nov 19-20) — invite more. 00321R1 final decision being processed (Nov 20). New invitation to handle PMEN-D-26-00578 (farming populations' mental health, Nov 24). PLOS action reminders on 00244R1, 00542 and 00612 (Nov 27). New request to step in as editor on reassigned PMEN-D-26-00531R1 (Nov 28)
 - [ ] PH WINS: Maddy Popalis says they're happy to have you on board; office closed Thanksgiving week, open the first week of December (Nov 18) — propose a time (Ross replied too)
-- [ ] TODAY Wed Dec 2: Jen and Caitlin present the data channel to state legislators (Group 1 12:10-12:25, Group 2 12:35-12:50). Data Channel Touchbase moved to 2-2:30 PM (Zoom); Jen's agenda (Dec 1): "Jen/Mohammed: recap of meeting with data lead, Ben Cooper", then Deloitte kickoff prep and PM onboarding, how we work (executive check-ins, data accelerator team meetings), communication across Bursky. Thu Dec 3, 10 AM: Dean Galea guest lecture in PHS1000; Samuel Ekanem joins the TAs at the door with recruitment materials. Mon Dec 7, 2 PM: BSPH x Deloitte strategy meeting (Liv Most's Zoom)
+- [ ] TODAY Thu Dec 3, 10 AM: Dean Galea's Why Health? lecture in PHS1000, Brown 100; you moderate the discussion (Becky from ~9:15, Emma at 9:30; Yuxin has the run of show). Ans forwarded (Dec 2) Hannah Lee's question for Sandro about the Doctors Without Borders field work in Somalia and its most meaningful moment, to weave in if time permits. Mon Dec 7: BSPH x Deloitte strategy meeting CANCELLED (Dec 2) and replaced by Caitlin's Deloitte kickoff (preliminary agenda attached, Dec 2): "Data Channel Accelerator + Deloitte" and "Project Closing and Next Steps + Deloitte" in Hillman 250 (times in Liv's invites); intro with Carrie Rogers at 12 PM. Caitlin also asked Deloitte (Dec 2) for questions ahead of the 1.5 hours on the data channel; Jen asked for their agenda and team roles
 - [ ] PLOS One: review invitation (vaccine readiness among BC teachers, PONE-D-26-06558R1, Nov 16; reminder Nov 18); PONE-D-25-51112R2 final reminder (Nov 14)
 - [ ] PLOS One: new review invitation PONE-D-26-43830 (malnutrition interventions for women and girls in Pakistan, Nov 25)
 - [ ] EA Quinn forwarded (Nov 17) Samuel Ekanem's offer of a 10-minute MPH admissions talk to PHS1000 students; decide with Ans
-- [ ] PH3: Angela sent David D'Addona overlapping December times for you and her (Dec 1) for the Springer kickoff; Jim to weigh in. Jim shared the PH1 and PH2 OneDrive folders (Nov 29) and asks you to confirm you can open them. Sandro has the Word files for his chapters and will edit them and send them to you for review before they go to others: "you will get them in early 2027" (Dec 1)
+- [ ] PH3: Springer kickoff — Lucia Gunzel can't do Dec 16, Jim is free Dec 17 and 18, and Lucia is sending an invite (Dec 2); check it against the BIG talk, Fri Dec 18 at 9 AM. Sandro has the Word files for his chapters and will send his edits to you for review in early 2027 (Dec 1)
 - [ ] Isabella Li: independent-research meeting accepted for Tuesday after 2 (Nov 24, Zoom link sent); Isabella put papers and a research question in the shared drive and asked Kirsten how to apply for PH 3900
 - [ ] Kristin Brig-Ortiz asks you, Ans and Chen for a 'future of disease control' take for a history lecture next week (Nov 24; Ans replied)
-- [ ] Liv Most: PHAL's new project manager, Carrie, starts Mon Dec 7 to assist with the Data Channel; Liv asks (Dec 1) whether you have 30 minutes for an introductory meeting
 - [ ] Epidemiology Matters: Kerry sent Chapter 9 with a few more DAG edits on top of Sandro's (Dec 1): "I think now it should be good" — move to finals. Emma Hodgdon chased OUP support on the contract (Dec 1)
-- [ ] PLOS MH: revised PMEN-D-26-00318R1 (GDS-5 in Ecuadorian samples) assigned to you for review (Dec 2)
+- [ ] PLOS MH: revised PMEN-D-26-00318R1 (GDS-5 in Ecuadorian samples) assigned to you for review (Dec 2). PLOS action reminders again on 00244R1, 00542 and 00612 (Dec 3)
+- [ ] Bree Bode asks (Dec 2) whether you will give the Biomedical Model guest lecture again in Theories, Models, and Frameworks: Tue Feb 2, 11:30 (room TBD); Kristin Brig-Ortiz copied
+- [ ] Krisney Andre (Public Health minor) asks for a letter of recommendation for an opportunity (Dec 2)
 - [ ] ANCHOR-MH: Brady Heward checked in (Dec 1) after an ANCHOR-MH session with Dave Ross; offers help
 - [ ] PHS1000: DR reported a no-show for one student's exam (Dec 1); Ans said you or Ans would reach out, then wrote to the student (Dec 2) and asked Kirsten about incomplete or retake options — check whether anything is left for you
 - [ ] Salma forwarded a Thanksgiving dinner invitation for Thu Nov 26 for you and the family (Nov 20) — RSVP
@@ -114,7 +115,7 @@ Maintained by the weekday morning brief. Each morning: yesterday's email is revi
 - [ ] Yahoo → Gmail POP fetch — parked as convoluted for now
 
 ### Portfolio (tracked; work as directed)
-- [ ] MPH new course (AI & Digital Innovation): you present to the MPH Education Subcommittee Mon Nov 30, 12 PM, Zoom (5-8 min plus Q&A, with Sara Malone). Course proposal form + draft syllabus (sections I, II, V-Assignments, VI, VII) due EOD FRI NOV 20 to Jonesey and Charlene (Jonesey, Nov 16); weekend option: send to Charlene, who circulates Monday
+- [ ] MPH new course (AI & Digital Innovation): PASSED the MPH Education Subcommittee vote (Charlene, Dec 2); no feedback beyond what was already given
 - [ ] PH3 textbook, 3rd edition (Springer): digital-team meeting held Fri Oct 16; David D'Addona's follow-up and Anna Brigido's CourseConnect demo materials are in mail — no solo deadline yet
 - [ ] AI & Digital Innovation Public Health Survey (Brownson/Layden): standalone vs. PH WINS module; concept note owed
 - [ ] WHO Global Report on Commercial Determinants of Health: drafting group reconvened; you said (Oct 10) you'd join the 15:00 session
@@ -135,6 +136,10 @@ Maintained by the weekday morning brief. Each morning: yesterday's email is revi
 
 ## Done
 
+- [x] 2026-12-03 — MPH course (AI & Digital Innovation) approved by the subcommittee vote (Charlene, Dec 2)
+- [x] 2026-12-03 — Carrie Rogers intro set for Mon Dec 7, 12 PM (Liv, Dec 2)
+- [x] 2026-12-03 — PH1/PH2 OneDrive access confirmed: Jim confirmed your PH1 access and Angela verified hers (Dec 2)
+- [x] 2026-12-03 — Galea lecture run of show sent (Dec 2); Becky added the attendance QR code to the slides and sent them to AJ
 - [x] 2026-12-02 — DDOH Viewpoint next venue: Sandro agreed with Jay on AJPH (Dec 1); Jay will revise within a week or so and return a copy with a submission plan (Dec 2)
 - [x] 2026-12-02 — Data accelerator meeting with Ben Cooper held; recap is on the Dec 2 touchbase agenda
 - [x] 2026-12-02 — PH3 chapter Word files with Sandro (Dec 1); Angela sent the Springer kickoff times for you and her
