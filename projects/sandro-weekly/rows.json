@@ -1,5 +1,5 @@
 {
-  "title_date": "27 November 2026",
+  "title_date": "4 December 2026",
   "excluded_from_sandro": [
     "ANCHOR-MH Nigeria",
     "PLOS Mental Health editor queue",
@@ -22,10 +22,10 @@
     },
     {
       "ms": "Digital Environments as Health Environments: Reframing Digital Health for Population Health",
-      "stage": "Revise & resubmit received (Sep 17); two external reviews",
+      "stage": "Revision (R1) resubmitted Nov 28 after Sandro's read",
       "journal": "SSM-Population Health",
-      "next": "Revise per reviewers point-by-point response",
-      "due": "Nov 12, 2026"
+      "next": "Await decision",
+      "due": ""
     },
     {
       "ms": "MaRVIN Burden paper — Trauma, Displacement, and Common Mental Disorders in Populations Exposed to Ongoing High-Prevalence Violence",
@@ -64,9 +64,9 @@
     },
     {
       "ms": "Digital Determinants of Health Viewpoint (with Jay Shaw)",
-      "stage": "Reframed around the midterms and AI (Nov 12); Sandro approved",
-      "journal": "JAMA Health Forum",
-      "next": "Submitted to JAMA by Jay (Nov 13)",
+      "stage": "Declined by JAMA Health Forum (Dec 1); reviews judged useful",
+      "journal": "AJPH (next)",
+      "next": "Jay revising, with a submission plan in about a week (Dec 2)",
       "due": ""
     }
   ],
@@ -129,8 +129,8 @@
   "teaching": [
     {
       "name": "PHS1000 (Foundations in Public Health)",
-      "update": "Lab IV completed online over Thanksgiving week; exam review sessions scheduled; final exam finalized",
-      "next": "Final exam Dec 1; Dean Galea guest lecture in December"
+      "update": "Final exam held Dec 1, with makeup and accommodated exams handled; Dean Galea's Why Health? guest lecture held Dec 3, books distributed to students",
+      "next": "Final grading and semester close"
     },
     {
       "name": "RA / TA mentoring pipeline",
@@ -151,8 +151,8 @@
     },
     {
       "name": "Epidemiology Matters",
-      "update": "Contract language confirmed by all; OUP sending it by Adobe Sign (Nov 16). Chapter 2 revised and returned by Sandro with notes (Nov 20); Kerry drafted a DAG section, Sandro edited chapters 8-10 (Nov 17). B&W print, color e-book; final manuscript Feb 27, 2027",
-      "next": "Apply Sandro's Chapter 2 notes; remaining chapter edits"
+      "update": "Chapters 1, 2, 3, 4, 8, 10 and 14 moved to finals (Nov 30); Kerry's Chapter 9 edits in (Dec 1); OUP chasing the Adobe Sign contract (Dec 1). B&W print, color e-book; final manuscript Feb 27, 2027",
+      "next": "Chapter 9 to finals; remaining chapters"
     },
     {
       "name": "St. Louis SHINE Survey",
@@ -176,8 +176,8 @@
     },
     {
       "name": "AI & Digital Innovation in Public Health Curriculum (MPH)",
-      "update": "Course proposal form and draft syllabus sent to Jonesey and Charlene (Nov 20)",
-      "next": "Present to the MPH Education Subcommittee (Nov 30, Hillman 210)"
+      "update": "Presented to the MPH Education Subcommittee (Nov 30); course approved by committee vote (Dec 2)",
+      "next": "Schedule the course offering"
     },
     {
       "name": "Lancet Global Gun Violence Commission",
@@ -186,15 +186,15 @@
     },
     {
       "name": "Public Health 3rd edition (Springer)",
-      "update": "Agreement signed (Nov 4); matrix meeting held with Angela and Jim (Nov 24); Jim located the PH1 and PH2 chapter files and ancillaries; Springer named Lucia Gunzel as Content Development Editor",
-      "next": "December meeting with Springer; chapter Word files to Sandro (ch. 1, 5, 6, 15)"
+      "update": "Agreement signed (Nov 4); matrix meeting with Angela and Jim (Nov 24); PH1 and PH2 folders shared and access confirmed (Dec 2); chapter Word files with Sandro for edits, returning early 2027",
+      "next": "Springer kickoff Dec 17 or 18"
     }
   ],
   "training": [
     {
       "name": "Teaching with AI series (Eddie Watson, FRPHC course developer team)",
-      "status": "Sessions ongoing; FRPHC session Nov 20",
-      "next": "Next session Dec 4"
+      "status": "Final scheduled session Dec 4",
+      "next": "None scheduled"
     },
     {
       "name": "MIT Applied AI and Data Science Program",
