@@ -22,7 +22,7 @@ Maintained by the weekday morning brief. Each morning: yesterday's email is revi
 - [ ] 1. Epidemiology Matters Chapter 2: sent; Sandro returned it with typographical fixes and notes this morning (Nov 20: style changes work and should carry through; update the dates of examples) — apply the notes
 - [ ] 4. BIG talk MOVED TO FRI DEC 18, 9 AM (Ross and Yi, Nov 18: "he'll need a bit more time"; Amanda takes Friday's slot). Script "A Law Against a Number" (https://claude.ai/artifact/6UwDa9bDmaL4vNAMfDMCSJ) runs 30 min + 5 Q&A. Open: record the demo, clear from-memory facts, confirm survey figures and wording, build 18 slides, screenshots for slides 13-15, read aloud against a clock
 
-### Needs you now (brief, Thu Dec 3)
+### Needs you now (brief, Fri Dec 4)
 - [ ] SSM-PH revision (Digital Environments, SSMPH-D-26-00361): DUE NOV 12 (system updated Oct 21)
 - [ ] ISTSS thank-you notes to Nuha Alshabani and Jaimie Gradus — drafted, paste-ready in `istss-2026-discussant/emails/15-nuha-thankyou.md` and `16-jaimie-thankyou.md` (Nuha's has two brackets only you can fill)
 - [ ] PHS1000 Thu Oct 22 has no guest (Saffiyah Poole out; she thanked you Oct 19) — session plan with Ans
@@ -68,12 +68,11 @@ Maintained by the weekday morning brief. Each morning: yesterday's email is revi
 - [ ] BIG Fri Nov 20: Ross told Yi Wang you will give a short presentation with discussion; agenda items due to Yi by Wed Nov 18
 - [ ] Thuy-Duong asks for course recommendations for an interest in epidemiology (Nov 10)
 - [ ] WashU Cares follow-up question on the student you referred (Nov 11)
-- [ ] Dean Galea guest lecture in PHS1000 Thu Dec 3 (AJ's notice, Nov 11)
 - [ ] Postdoc group portrait Fri Nov 20, 1 PM (Zachary Linhares)
 - [ ] PLOS MH: required reviews in for PMEN-D-26-00244R1 (Togo leprosy, Nov 14; another review completed and required number received again Nov 20) — decision due; invitation to handle PMEN-D-26-00612 (Nov 16); revised PMEN-D-26-00321R1 assigned for review (Nov 16)
 - [ ] PLOS MH: you agreed to handle 00612 and 00542 (Nov 19); four reviewers have now declined 00542 (Nov 19-20) — invite more. 00321R1 final decision being processed (Nov 20). New invitation to handle PMEN-D-26-00578 (farming populations' mental health, Nov 24). PLOS action reminders on 00244R1, 00542 and 00612 (Nov 27). New request to step in as editor on reassigned PMEN-D-26-00531R1 (Nov 28)
 - [ ] PH WINS: Maddy Popalis says they're happy to have you on board; office closed Thanksgiving week, open the first week of December (Nov 18) — propose a time (Ross replied too)
-- [ ] TODAY Thu Dec 3, 10 AM: Dean Galea's Why Health? lecture in PHS1000, Brown 100; you moderate the discussion (Becky from ~9:15, Emma at 9:30; Yuxin has the run of show). Ans forwarded (Dec 2) Hannah Lee's question for Sandro about the Doctors Without Borders field work in Somalia and its most meaningful moment, to weave in if time permits. Mon Dec 7: BSPH x Deloitte strategy meeting CANCELLED (Dec 2) and replaced by Caitlin's Deloitte kickoff (preliminary agenda attached, Dec 2): "Data Channel Accelerator + Deloitte" and "Project Closing and Next Steps + Deloitte" in Hillman 250 (times in Liv's invites); intro with Carrie Rogers at 12 PM. Caitlin also asked Deloitte (Dec 2) for questions ahead of the 1.5 hours on the data channel; Jen asked for their agenda and team roles
+- [ ] TODAY Fri Dec 4: FRPHC course-developer session 10-12 (last on the list); Sandro weekly question round ~12:40, reply by ~5 PM. Mon Dec 7: Deloitte kickoff with the Public Health Action Labs ("Data Channel Accelerator + Deloitte" and "Project Closing and Next Steps + Deloitte", Hillman 250; times in Liv's invites). Deloitte (Colleen Wheeler) sent slides to guide the discussions (Dec 3). Carrie Rogers intro at 12 PM
 - [ ] PLOS One: review invitation (vaccine readiness among BC teachers, PONE-D-26-06558R1, Nov 16; reminder Nov 18); PONE-D-25-51112R2 final reminder (Nov 14)
 - [ ] PLOS One: new review invitation PONE-D-26-43830 (malnutrition interventions for women and girls in Pakistan, Nov 25)
 - [ ] EA Quinn forwarded (Nov 17) Samuel Ekanem's offer of a 10-minute MPH admissions talk to PHS1000 students; decide with Ans
@@ -82,10 +81,10 @@ Maintained by the weekday morning brief. Each morning: yesterday's email is revi
 - [ ] Kristin Brig-Ortiz asks you, Ans and Chen for a 'future of disease control' take for a history lecture next week (Nov 24; Ans replied)
 - [ ] Epidemiology Matters: Kerry sent Chapter 9 with a few more DAG edits on top of Sandro's (Dec 1): "I think now it should be good" — move to finals. Emma Hodgdon chased OUP support on the contract (Dec 1)
 - [ ] PLOS MH: revised PMEN-D-26-00318R1 (GDS-5 in Ecuadorian samples) assigned to you for review (Dec 2). PLOS action reminders again on 00244R1, 00542 and 00612 (Dec 3)
+- [ ] PLOS MH: request to step in as editor on reassigned PMEN-D-26-00056R4 (Dec 4)
 - [ ] Bree Bode asks (Dec 2) whether you will give the Biomedical Model guest lecture again in Theories, Models, and Frameworks: Tue Feb 2, 11:30 (room TBD); Kristin Brig-Ortiz copied
 - [ ] Krisney Andre (Public Health minor) asks for a letter of recommendation for an opportunity (Dec 2)
 - [ ] ANCHOR-MH: Brady Heward checked in (Dec 1) after an ANCHOR-MH session with Dave Ross; offers help
-- [ ] PHS1000: DR reported a no-show for one student's exam (Dec 1); Ans said you or Ans would reach out, then wrote to the student (Dec 2) and asked Kirsten about incomplete or retake options — check whether anything is left for you
 - [ ] Salma forwarded a Thanksgiving dinner invitation for Thu Nov 26 for you and the family (Nov 20) — RSVP
 - [ ] Portia Francois: you agreed to write the recommendation (Drimolen Cave Field School); Portia sent points to highlight (Nov 23) and WashU Global Gateway sent the study-abroad recommendation form (Nov 24) — complete it
 - [ ] Gavin sent the Zoom link and the manuscript for this week's meeting (Nov 23). Amanda's weekly meeting is back on the calendar (accepted Nov 23)
@@ -95,10 +94,10 @@ Maintained by the weekday morning brief. Each morning: yesterday's email is revi
 - [ ] Dr. Ojo Tunde sent ISTSS expense receipts to you and Maggie (Oct 28)
 - [ ] Brain and Behavior review invitation 4280970 (PTSD in Elazig earthquake victims, Oct 28; reminder Nov 1)
 - [ ] Sandro sent you and Katherine Keyes two emails with attachments and no message text (Oct 28): "Errata" (Epidemiology Matters errata PDF) and "EMM"
-- [ ] SPH Dean's office sent you a calendar invite (Oct 28; details in the .ics, not on the Google calendar)
+- [ ] SPH Dean's office sent you a calendar invite (Oct 28; details in the .ics, not on the Google calendar). Another "Mohammed Abba-Aji + Dean Galea" invite came Dec 1 and again Dec 3 (body empty; time in the .ics)
 - [ ] MIT Applied AI: repeat "Intro to the World of AI" session Sat Oct 31, 12-2 PM CT
 - [ ] Data Channel Touchbase (Liv Most): weekly Wednesdays 11:30 AM from Nov 11
-- [ ] Tarik Tuncay: you missed each other Fri Oct 16 (he was working remotely) — rebook coffee
+- [ ] Tarik Tuncay: you missed each other Fri Oct 16 (he was working remotely) — rebook coffee. You introduced Tarik to Salma Abdalla (Dec 3); both replied warmly
 - [ ] Sandro wants to talk "next steps / your engagement around the PHALs" (Oct 11) — not yet on a calendar as far as mail shows
 - [ ] Paul Erwin email still a paste-ready draft (Oct 7) — his address, the book title, and which class still blank
 - [ ] Bella Gomez and Becky Light replies (paste-ready Oct 9) — no evidence either went; confirm or drop
@@ -136,6 +135,9 @@ Maintained by the weekday morning brief. Each morning: yesterday's email is revi
 
 ## Done
 
+- [x] 2026-12-04 — Dean Galea's Why Health? lecture held in PHS1000 (Dec 3); Becky uploaded the final lecture slides and students are collecting books from AJ in Hillman 237
+- [x] 2026-12-04 — PHS1000 student who missed the DR exam updated you and Ans on next steps (Dec 3); Ans replied
+- [x] 2026-12-04 — AJ printed your Dec 3 print request
 - [x] 2026-12-03 — MPH course (AI & Digital Innovation) approved by the subcommittee vote (Charlene, Dec 2)
 - [x] 2026-12-03 — Carrie Rogers intro set for Mon Dec 7, 12 PM (Liv, Dec 2)
 - [x] 2026-12-03 — PH1/PH2 OneDrive access confirmed: Jim confirmed your PH1 access and Angela verified hers (Dec 2)
