@@ -22,7 +22,7 @@ Maintained by the weekday morning brief. Each morning: yesterday's email is revi
 - [ ] 1. Epidemiology Matters Chapter 2: sent; Sandro returned it with typographical fixes and notes this morning (Nov 20: style changes work and should carry through; update the dates of examples) — apply the notes
 - [ ] 4. BIG talk MOVED TO FRI DEC 18, 9 AM (Ross and Yi, Nov 18: "he'll need a bit more time"; Amanda takes Friday's slot). Script "A Law Against a Number" (https://claude.ai/artifact/6UwDa9bDmaL4vNAMfDMCSJ) runs 30 min + 5 Q&A. Open: record the demo, clear from-memory facts, confirm survey figures and wording, build 18 slides, screenshots for slides 13-15, read aloud against a clock
 
-### Needs you now (brief, Mon Dec 7)
+### Needs you now (brief, Tue Dec 8)
 - [ ] SSM-PH revision (Digital Environments, SSMPH-D-26-00361): DUE NOV 12 (system updated Oct 21)
 - [ ] ISTSS thank-you notes to Nuha Alshabani and Jaimie Gradus — drafted, paste-ready in `istss-2026-discussant/emails/15-nuha-thankyou.md` and `16-jaimie-thankyou.md` (Nuha's has two brackets only you can fill)
 - [ ] PHS1000 Thu Oct 22 has no guest (Saffiyah Poole out; she thanked you Oct 19) — session plan with Ans
@@ -69,10 +69,10 @@ Maintained by the weekday morning brief. Each morning: yesterday's email is revi
 - [ ] Thuy-Duong asks for course recommendations for an interest in epidemiology (Nov 10)
 - [ ] WashU Cares follow-up question on the student you referred (Nov 11)
 - [ ] Postdoc group portrait Fri Nov 20, 1 PM (Zachary Linhares)
-- [ ] PLOS MH: required reviews in for PMEN-D-26-00244R1 (Togo leprosy, Nov 14; another review completed and required number received again Nov 20) — decision due; invitation to handle PMEN-D-26-00612 (Nov 16); revised PMEN-D-26-00321R1 assigned for review (Nov 16)
+- [ ] PLOS MH: decision "Revision required" sent on PMEN-D-26-00244R1 (Dec 8); 00542 and 00612 still in your queue (reminders Dec 3); weekly assignments summary Dec 7
 - [ ] PLOS MH: you agreed to handle 00612 and 00542 (Nov 19); four reviewers have now declined 00542 (Nov 19-20) — invite more. 00321R1 final decision being processed (Nov 20). New invitation to handle PMEN-D-26-00578 (farming populations' mental health, Nov 24). PLOS action reminders on 00244R1, 00542 and 00612 (Nov 27). New request to step in as editor on reassigned PMEN-D-26-00531R1 (Nov 28)
 - [ ] PH WINS: Maddy Popalis says they're happy to have you on board; office closed Thanksgiving week, open the first week of December (Nov 18) — propose a time (Ross replied too)
-- [ ] TODAY Mon Dec 7: Carrie Rogers intro at 12 PM (first day); Deloitte kickoff with the Public Health Action Labs in the afternoon ("Data Channel Accelerator + Deloitte" and "Project Closing and Next Steps + Deloitte", Hillman 250; times in Liv's invites). Deloitte (Cole Wheeler) sent slides (Dec 3); Jen sent Deloitte the Bursky Data Channel team list (Dec 6). Caitlin asked Liv (Dec 5) to set up biweekly meetings for Caitlin and you
+- [ ] TODAY Tue Dec 8: Zoe Rochester stops by Hillman for the Intro Epi textbook; Adjoa collects the remaining paper finals from Jim Conlon (Adjoa around 9-2). Caitlin's biweekly meetings with you: Liv to schedule (Dec 5)
 - [ ] PLOS One: review invitation (vaccine readiness among BC teachers, PONE-D-26-06558R1, Nov 16; reminder Nov 18); PONE-D-25-51112R2 final reminder (Nov 14)
 - [ ] PLOS One: new review invitation PONE-D-26-43830 (malnutrition interventions for women and girls in Pakistan, Nov 25)
 - [ ] EA Quinn forwarded (Nov 17) Samuel Ekanem's offer of a 10-minute MPH admissions talk to PHS1000 students; decide with Ans
@@ -82,14 +82,15 @@ Maintained by the weekday morning brief. Each morning: yesterday's email is revi
 - [ ] Epidemiology Matters: Kerry sent Chapter 9 with a few more DAG edits on top of Sandro's (Dec 1): "I think now it should be good" — move to finals. Emma Hodgdon chased OUP support on the contract (Dec 1). Sandro (Dec 6) has gone over all: "Good on 5"; two points on Chapter 6, one on the epidemiologymatters.com/farrlandia/census reference — answer them
 - [ ] PLOS MH: revised PMEN-D-26-00318R1 (GDS-5 in Ecuadorian samples) assigned to you for review (Dec 2). PLOS action reminders again on 00244R1, 00542 and 00612 (Dec 3)
 - [ ] PLOS MH: request to step in as editor on reassigned PMEN-D-26-00056R4 (Dec 4)
+- [ ] PH&S spring lunch series: AJ proposes you host Fri Feb 19, 11 AM, Hillman 100, "public health research" (Dec 7); confirm time and topic (Mary and Ans have replied)
+- [ ] Yuxin asks (Dec 7) whether the TAs have onsite activities or a meeting this week, or only grading; Ans said you can advise
 - [ ] PHS1000: Muhan Wang wrote to you and Ans (Dec 7) asking for a final-exam accommodation, citing medical circumstances
 - [ ] Zoe Rochester (Intro Epi TA, spring): picks up the textbook at Hillman Tue Dec 8; thanked you for the recommendations and expects the Copenhagen application may use one (Dec 6)
-- [ ] Bree Bode asks (Dec 2) whether you will give the Biomedical Model guest lecture again in Theories, Models, and Frameworks: Tue Feb 2, 11:30 (room TBD); Kristin Brig-Ortiz copied
 - [ ] Krisney Andre (Public Health minor) asks for a letter of recommendation for an opportunity (Dec 2)
-- [ ] ANCHOR-MH: Brady Heward checked in (Dec 1); you replied (Dec 7) asking Brady and Dave for openings later this week or next so you can convene everyone
+- [ ] ANCHOR-MH: pick a time. Khrystyna sent Dave Ross's openings next week (Alberta time, UTC-6; Dec 7): Mon Dec 14 11 AM, Wed Dec 16 9 or 10 AM, Fri Dec 18 (times in mail); Brady can do Mon Dec 14 11 AM or Fri Dec 18 8 or 9 AM (Dec 7). Mon Dec 14 11 AM MT = 12 PM CT; Fri Dec 18 slots overlap the BIG talk (9 AM CT)
 - [ ] Salma forwarded a Thanksgiving dinner invitation for Thu Nov 26 for you and the family (Nov 20) — RSVP
 - [ ] Portia Francois: you agreed to write the recommendation (Drimolen Cave Field School); Portia sent points to highlight (Nov 23) and WashU Global Gateway sent the study-abroad recommendation form (Nov 24) — complete it
-- [ ] Gavin sent the Zoom link and the manuscript for this week's meeting (Nov 23). Amanda's weekly meeting is back on the calendar (accepted Nov 23)
+- [ ] Gavin: you cancelled the Mon Dec 7 morning meeting for the Deloitte visit and said you would be in touch (Dec 7) — rebook. Amanda's weekly meeting is back on the calendar (accepted Nov 23)
 - [x] PH3 to-do matrix DELIVERED; Sandro "terrific", Angela "impressive" (Nov 9). Was: (AH/JS/MAA/SG, to-dos and timelines, as done for EMM) for Sandro and Angela: you said "by the weekend" (Oct 29)
 - [ ] Dagmawi Shibeshi (MPH '27, Meet the Experts committee) asks to meet in person next week for career advice (Oct 29)
 - [ ] SPH Events: After the Midterms fireside chat and dinner, Holmes Lounge, Mon Nov 16, 6 PM — RSVP (SPH Events followed up Nov 11)
@@ -137,6 +138,9 @@ Maintained by the weekday morning brief. Each morning: yesterday's email is revi
 
 ## Done
 
+- [x] 2026-12-08 — Biomedical Model guest lecture for Bree Bode (Tue Feb 2, 11:30) agreed; Kristin: "Hooray! Thank so much, Mohammed!" (Dec 7)
+- [x] 2026-12-08 — Deloitte kickoff with the Public Health Action Labs held Mon Dec 7; Carrie Rogers started
+- [x] 2026-12-08 — DDOH Viewpoint: Jay will revise the week of Dec 14 and share a draft; Sandro: "very good" (Dec 7)
 - [x] 2026-12-07 — PHS1000 Lab IV grading complete (Sophie, Dec 6); Abel traced the 81.20 extra-credit display to the missing midterm column and resolved the attendance fixes (Dec 5)
 - [x] 2026-12-07 — Jen sent the Bouchet Graduate Honor Society recommendation ("Here you go. Good luck!", Dec 4)
 - [x] 2026-12-04 — Dean Galea's Why Health? lecture held in PHS1000 (Dec 3); Becky uploaded the final lecture slides and students are collecting books from AJ in Hillman 237
