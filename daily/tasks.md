@@ -139,7 +139,7 @@ Maintained by the weekday morning brief. Each morning: yesterday's email is revi
 ## Done
 
 - [x] 2026-12-08 — Biomedical Model guest lecture for Bree Bode (Tue Feb 2, 11:30) agreed; Kristin: "Hooray! Thank so much, Mohammed!" (Dec 7)
-- [x] 2026-12-08 — Deloitte kickoff with the Public Health Action Labs held Mon Dec 7; Carrie Rogers started
+- [x] 2026-12-08 — Deloitte kickoff with the Public Health Action Labs, Mon Dec 7 (you told Gavin that morning you were expecting the Deloitte team)
 - [x] 2026-12-08 — DDOH Viewpoint: Jay will revise the week of Dec 14 and share a draft; Sandro: "very good" (Dec 7)
 - [x] 2026-12-07 — PHS1000 Lab IV grading complete (Sophie, Dec 6); Abel traced the 81.20 extra-credit display to the missing midterm column and resolved the attendance fixes (Dec 5)
 - [x] 2026-12-07 — Jen sent the Bouchet Graduate Honor Society recommendation ("Here you go. Good luck!", Dec 4)
