@@ -22,7 +22,7 @@ Maintained by the weekday morning brief. Each morning: yesterday's email is revi
 - [ ] 1. Epidemiology Matters Chapter 2: sent; Sandro returned it with typographical fixes and notes this morning (Nov 20: style changes work and should carry through; update the dates of examples) — apply the notes
 - [ ] 4. BIG talk MOVED TO FRI DEC 18, 9 AM (Ross and Yi, Nov 18: "he'll need a bit more time"; Amanda takes Friday's slot). Script "A Law Against a Number" (https://claude.ai/artifact/6UwDa9bDmaL4vNAMfDMCSJ) runs 30 min + 5 Q&A. Open: record the demo, clear from-memory facts, confirm survey figures and wording, build 18 slides, screenshots for slides 13-15, read aloud against a clock
 
-### Needs you now (brief, Tue Dec 8)
+### Needs you now (brief, Wed Dec 9)
 - [ ] SSM-PH revision (Digital Environments, SSMPH-D-26-00361): DUE NOV 12 (system updated Oct 21)
 - [ ] ISTSS thank-you notes to Nuha Alshabani and Jaimie Gradus — drafted, paste-ready in `istss-2026-discussant/emails/15-nuha-thankyou.md` and `16-jaimie-thankyou.md` (Nuha's has two brackets only you can fill)
 - [ ] PHS1000 Thu Oct 22 has no guest (Saffiyah Poole out; she thanked you Oct 19) — session plan with Ans
@@ -69,24 +69,25 @@ Maintained by the weekday morning brief. Each morning: yesterday's email is revi
 - [ ] Thuy-Duong asks for course recommendations for an interest in epidemiology (Nov 10)
 - [ ] WashU Cares follow-up question on the student you referred (Nov 11)
 - [ ] Postdoc group portrait Fri Nov 20, 1 PM (Zachary Linhares)
-- [ ] PLOS MH: decision "Revision required" sent on PMEN-D-26-00244R1 (Dec 8); 00542 and 00612 still in your queue (reminders Dec 3); weekly assignments summary Dec 7
+- [ ] PLOS MH: URGENT reminders on 00542 and 00612 (Dec 9, "Response Required within 24 hours"); new request to step in as editor on reassigned PMEN-D-26-00342R1 (HIV care staff mental-health training, Senegal; accept or decline within 24-48 hours, Dec 9). Decision "Revision required" sent on 00244R1 (Dec 8)
 - [ ] PLOS MH: you agreed to handle 00612 and 00542 (Nov 19); four reviewers have now declined 00542 (Nov 19-20) — invite more. 00321R1 final decision being processed (Nov 20). New invitation to handle PMEN-D-26-00578 (farming populations' mental health, Nov 24). PLOS action reminders on 00244R1, 00542 and 00612 (Nov 27). New request to step in as editor on reassigned PMEN-D-26-00531R1 (Nov 28)
 - [ ] PH WINS: Maddy Popalis says they're happy to have you on board; office closed Thanksgiving week, open the first week of December (Nov 18) — propose a time (Ross replied too)
-- [ ] TODAY Tue Dec 8: Zoe Rochester stops by Hillman for the Intro Epi textbook; Adjoa collects the remaining paper finals from Jim Conlon (Adjoa around 9-2). Caitlin's biweekly meetings with you: Liv to schedule (Dec 5)
+- [ ] THU DEC 10: Muhan Wang's remote makeup exam, 2 PM Central (Muhan, Dec 8; Kirsten said instructors have discretion). Ans cancelled this week's PHS1000 teaching-team meetings and told the TAs to bring questions to you (Dec 8 night). Caitlin's biweekly meetings with you: Liv to schedule (Dec 5)
 - [ ] PLOS One: review invitation (vaccine readiness among BC teachers, PONE-D-26-06558R1, Nov 16; reminder Nov 18); PONE-D-25-51112R2 final reminder (Nov 14)
 - [ ] PLOS One: new review invitation PONE-D-26-43830 (malnutrition interventions for women and girls in Pakistan, Nov 25)
 - [ ] EA Quinn forwarded (Nov 17) Samuel Ekanem's offer of a 10-minute MPH admissions talk to PHS1000 students; decide with Ans
 - [ ] PH3: Springer kickoff — Lucia Gunzel can't do Dec 16, Jim is free Dec 17 and 18, and Lucia is sending an invite (Dec 2); check it against the BIG talk, Fri Dec 18 at 9 AM. Sandro has the Word files for his chapters and will send his edits to you for review in early 2027 (Dec 1)
 - [ ] Isabella Li: independent-research meeting accepted for Tuesday after 2 (Nov 24, Zoom link sent); Isabella put papers and a research question in the shared drive and asked Kirsten how to apply for PH 3900
 - [ ] Kristin Brig-Ortiz asks you, Ans and Chen for a 'future of disease control' take for a history lecture next week (Nov 24; Ans replied)
-- [ ] Epidemiology Matters: Kerry sent Chapter 9 with a few more DAG edits on top of Sandro's (Dec 1): "I think now it should be good" — move to finals. Emma Hodgdon chased OUP support on the contract (Dec 1). Sandro (Dec 6) has gone over all: "Good on 5"; two points on Chapter 6, one on the epidemiologymatters.com/farrlandia/census reference — answer them
+- [ ] Epidemiology Matters: Kerry sent Chapter 9 with a few more DAG edits on top of Sandro's (Dec 1): "I think now it should be good" — move to finals. Emma Hodgdon chased OUP support on the contract (Dec 1). Sandro (Dec 6) has gone over all: "Good on 5"; two points on Chapter 6, one on the epidemiologymatters.com/farrlandia/census reference — answer them Emma Hodgdon sent the final first-edition files (text and figures) for use in revision (Dec 8); Sandro: "Thank you Emma, terrific."
 - [ ] PLOS MH: revised PMEN-D-26-00318R1 (GDS-5 in Ecuadorian samples) assigned to you for review (Dec 2). PLOS action reminders again on 00244R1, 00542 and 00612 (Dec 3)
 - [ ] PLOS MH: request to step in as editor on reassigned PMEN-D-26-00056R4 (Dec 4)
 - [ ] PH&S spring lunch series: AJ proposes you host Fri Feb 19, 11 AM, Hillman 100, "public health research" (Dec 7); confirm time and topic (Mary and Ans have replied)
 - [ ] Yuxin asks (Dec 7) whether the TAs have onsite activities or a meeting this week, or only grading; Ans said you can advise
-- [ ] PHS1000: Muhan Wang wrote to you and Ans (Dec 7) asking for a final-exam accommodation, citing medical circumstances
-- [ ] Zoe Rochester (Intro Epi TA, spring): picks up the textbook at Hillman Tue Dec 8; thanked you for the recommendations and expects the Copenhagen application may use one (Dec 6)
-- [ ] Krisney Andre (Public Health minor) asks for a letter of recommendation for an opportunity (Dec 2)
+- [ ] AJ Short (Dec 8): before giving the Intro Epi UTAs Canvas access, asks (1) whether Zoe Rochester and Ellie Solomon are the only UTAs for spring and (2) whether they should have gradebook access ("Undergraduate Course Support") or not ("Instructional Support")
+- [ ] BU IT ticket INC21026422 (recovering Sep 2022-Jul 2025 BU mail): waiting for Professor Michael Stein to approve (Colin Douglass, Dec 8)
+- [ ] Zoe Rochester (Intro Epi TA, spring): missed you at Hillman 23 Tue Dec 8; you offered to meet in the building or leave the textbook at the Suite, and Zoe asked where you were (Dec 8) — confirm the handoff. Zoe thanked you for the recommendations; the Copenhagen application may use one (Dec 6)
+- [ ] Krisney Andre: you agreed to write the letter; Krisney will send the draft and supporting materials by the end of this week or early next (Dec 8)
 - [ ] ANCHOR-MH: pick a time. Khrystyna sent Dave Ross's openings next week (Alberta time, UTC-6; Dec 7): Mon Dec 14 11 AM, Wed Dec 16 9 or 10 AM, Fri Dec 18 (times in mail); Brady can do Mon Dec 14 11 AM or Fri Dec 18 8 or 9 AM (Dec 7). Mon Dec 14 11 AM MT = 12 PM CT; Fri Dec 18 slots overlap the BIG talk (9 AM CT)
 - [ ] Salma forwarded a Thanksgiving dinner invitation for Thu Nov 26 for you and the family (Nov 20) — RSVP
 - [ ] Portia Francois: you agreed to write the recommendation (Drimolen Cave Field School); Portia sent points to highlight (Nov 23) and WashU Global Gateway sent the study-abroad recommendation form (Nov 24) — complete it
@@ -138,6 +139,10 @@ Maintained by the weekday morning brief. Each morning: yesterday's email is revi
 
 ## Done
 
+- [x] 2026-12-08 — Parth agreed to grade the remaining final perspectives for Josef's and Taly's students as they come in, before 6 PM Thursday (Parth, Dec 8)
+- [x] 2026-12-08 — Your response to Deloitte shared with Carrie Rogers; Carrie: "Thank you!" (Dec 8)
+- [x] 2026-12-08 — Alan Beck added you to the list for the grants-management intake form (Dec 8)
+- [x] 2026-12-08 — Muhan Wang accommodation settled: remote makeup exam Thu Dec 10, 2 PM Central (Muhan, Dec 8)
 - [x] 2026-12-08 — Biomedical Model guest lecture for Bree Bode (Tue Feb 2, 11:30) agreed; Kristin: "Hooray! Thank so much, Mohammed!" (Dec 7)
 - [x] 2026-12-08 — Deloitte kickoff with the Public Health Action Labs, Mon Dec 7 (you told Gavin that morning you were expecting the Deloitte team)
 - [x] 2026-12-08 — DDOH Viewpoint: Jay will revise the week of Dec 14 and share a draft; Sandro: "very good" (Dec 7)
