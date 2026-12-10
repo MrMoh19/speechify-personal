@@ -20,9 +20,9 @@ Maintained by the weekday morning brief. Each morning: yesterday's email is revi
 
 ### Today's focus (set Tue Nov 17, your list; open items carried to Mon Nov 23)
 - [ ] 1. Epidemiology Matters Chapter 2: sent; Sandro returned it with typographical fixes and notes this morning (Nov 20: style changes work and should carry through; update the dates of examples) — apply the notes
-- [ ] 4. BIG talk MOVED TO FRI DEC 18, 9 AM (Ross and Yi, Nov 18: "he'll need a bit more time"; Amanda takes Friday's slot). Script "A Law Against a Number" (https://claude.ai/artifact/6UwDa9bDmaL4vNAMfDMCSJ) runs 30 min + 5 Q&A. Open: record the demo, clear from-memory facts, confirm survey figures and wording, build 18 slides, screenshots for slides 13-15, read aloud against a clock
+- [ ] 4. BIG talk MOVED TO FRI DEC 18, 9 AM (Ross and Yi, Nov 18: "he'll need a bit more time"; Amanda takes Friday's slot). Script "A Law Against a Number" (https://claude.ai/artifact/6UwDa9bDmaL4vNAMfDMCSJ) runs 30 min + 5 Q&A. Open: record the demo, clear from-memory facts, confirm survey figures and wording, build 18 slides, screenshots for slides 13-15, read aloud against a clock. Todd Combs (Dec 9): materials for discussion due to Todd by WED DEC 16
 
-### Needs you now (brief, Wed Dec 9)
+### Needs you now (brief, Thu Dec 10)
 - [ ] SSM-PH revision (Digital Environments, SSMPH-D-26-00361): DUE NOV 12 (system updated Oct 21)
 - [ ] ISTSS thank-you notes to Nuha Alshabani and Jaimie Gradus — drafted, paste-ready in `istss-2026-discussant/emails/15-nuha-thankyou.md` and `16-jaimie-thankyou.md` (Nuha's has two brackets only you can fill)
 - [ ] PHS1000 Thu Oct 22 has no guest (Saffiyah Poole out; she thanked you Oct 19) — session plan with Ans
@@ -72,7 +72,7 @@ Maintained by the weekday morning brief. Each morning: yesterday's email is revi
 - [ ] PLOS MH: URGENT reminders on 00542 and 00612 (Dec 9, "Response Required within 24 hours"); new request to step in as editor on reassigned PMEN-D-26-00342R1 (HIV care staff mental-health training, Senegal; accept or decline within 24-48 hours, Dec 9). Decision "Revision required" sent on 00244R1 (Dec 8)
 - [ ] PLOS MH: you agreed to handle 00612 and 00542 (Nov 19); four reviewers have now declined 00542 (Nov 19-20) — invite more. 00321R1 final decision being processed (Nov 20). New invitation to handle PMEN-D-26-00578 (farming populations' mental health, Nov 24). PLOS action reminders on 00244R1, 00542 and 00612 (Nov 27). New request to step in as editor on reassigned PMEN-D-26-00531R1 (Nov 28)
 - [ ] PH WINS: Maddy Popalis says they're happy to have you on board; office closed Thanksgiving week, open the first week of December (Nov 18) — propose a time (Ross replied too)
-- [ ] THU DEC 10: Muhan Wang's remote makeup exam, 2 PM Central (Muhan, Dec 8; Kirsten said instructors have discretion). Ans cancelled this week's PHS1000 teaching-team meetings and told the TAs to bring questions to you (Dec 8 night). Caitlin's biweekly meetings with you: Liv to schedule (Dec 5)
+- [ ] TODAY THU DEC 10: Muhan Wang's remote makeup exam (LockDown Browser installed; Ans on your exam: "Yes, it is perfect!"). Muhan asks (7:52 AM UTC Dec 10) to move it from 2 PM to 3 PM — answer. Grading deadline for Public Health Leadership Perspective IV, 6 PM (Parth covering Josef's and Taly's students). Caitlin's biweekly meetings with you: Liv to schedule (Dec 5)
 - [ ] PLOS One: review invitation (vaccine readiness among BC teachers, PONE-D-26-06558R1, Nov 16; reminder Nov 18); PONE-D-25-51112R2 final reminder (Nov 14)
 - [ ] PLOS One: new review invitation PONE-D-26-43830 (malnutrition interventions for women and girls in Pakistan, Nov 25)
 - [ ] EA Quinn forwarded (Nov 17) Samuel Ekanem's offer of a 10-minute MPH admissions talk to PHS1000 students; decide with Ans
@@ -84,11 +84,12 @@ Maintained by the weekday morning brief. Each morning: yesterday's email is revi
 - [ ] PLOS MH: request to step in as editor on reassigned PMEN-D-26-00056R4 (Dec 4)
 - [ ] PH&S spring lunch series: AJ proposes you host Fri Feb 19, 11 AM, Hillman 100, "public health research" (Dec 7); confirm time and topic (Mary and Ans have replied)
 - [ ] Yuxin asks (Dec 7) whether the TAs have onsite activities or a meeting this week, or only grading; Ans said you can advise
+- [ ] MaRVIN-PHC: you sent Dr. Endie Waziri the brief, field SOP and XLSForm v0.2 (380 PHCs in 12 LGAs; Dec 10). Dr. Endie has "considerable reservations" about resources for the scale and will send the team's feedback early next week (Dec 10)
 - [ ] AJ Short (Dec 8): before giving the Intro Epi UTAs Canvas access, asks (1) whether Zoe Rochester and Ellie Solomon are the only UTAs for spring and (2) whether they should have gradebook access ("Undergraduate Course Support") or not ("Instructional Support")
-- [ ] BU IT ticket INC21026422 (recovering Sep 2022-Jul 2025 BU mail): waiting for Professor Michael Stein to approve (Colin Douglass, Dec 8)
-- [ ] Zoe Rochester (Intro Epi TA, spring): missed you at Hillman 23 Tue Dec 8; you offered to meet in the building or leave the textbook at the Suite, and Zoe asked where you were (Dec 8) — confirm the handoff. Zoe thanked you for the recommendations; the Copenhagen application may use one (Dec 6)
+- [ ] BU mail recovery (INC21026422): Michael Stein reactivated your BU email for the next month (Dec 9) — pull the Sep 2022-Jul 2025 records for the filing while it is open
+- [ ] Zoe Rochester: will collect the textbook later (Dec 9); sent drafts for the Columbia Summer Public Health Scholars Program and a second application, thanking you for helping with them (Dec 9) — review. The Copenhagen application may use a recommendation (Dec 6)
 - [ ] Krisney Andre: you agreed to write the letter; Krisney will send the draft and supporting materials by the end of this week or early next (Dec 8)
-- [ ] ANCHOR-MH: pick a time. Khrystyna sent Dave Ross's openings next week (Alberta time, UTC-6; Dec 7): Mon Dec 14 11 AM, Wed Dec 16 9 or 10 AM, Fri Dec 18 (times in mail); Brady can do Mon Dec 14 11 AM or Fri Dec 18 8 or 9 AM (Dec 7). Mon Dec 14 11 AM MT = 12 PM CT; Fri Dec 18 slots overlap the BIG talk (9 AM CT)
+- [ ] ANCHOR-MH Nigeria call MON DEC 14, 12 PM St. Louis (7 PM Nigeria, 11 AM Alberta): you invited Drs. Musami, Ojo and Abiso with David Ross and Brady Heward (Dec 9); Ojo and Musami confirmed (Dec 10), Abiso not yet. You promised an agenda ahead of the meeting
 - [ ] Salma forwarded a Thanksgiving dinner invitation for Thu Nov 26 for you and the family (Nov 20) — RSVP
 - [ ] Portia Francois: you agreed to write the recommendation (Drimolen Cave Field School); Portia sent points to highlight (Nov 23) and WashU Global Gateway sent the study-abroad recommendation form (Nov 24) — complete it
 - [ ] Gavin: you cancelled the Mon Dec 7 morning meeting for the Deloitte visit and said you would be in touch (Dec 7) — rebook. Amanda's weekly meeting is back on the calendar (accepted Nov 23)
@@ -139,6 +140,9 @@ Maintained by the weekday morning brief. Each morning: yesterday's email is revi
 
 ## Done
 
+- [x] 2026-12-09 — PHS1000 paper finals: Yuxin updated the six students' grades; Adjoa got the extra papers from Jim and is uploading (Dec 9)
+- [x] 2026-12-09 — Muhan's makeup exam prepared; Ans: "Yes, it is perfect!" (Dec 9)
+- [x] 2026-12-09 — ANCHOR-MH time chosen: Mon Dec 14, noon St. Louis, sent to the Nigeria team with David Ross and Brady Heward copied (Dec 9)
 - [x] 2026-12-08 — Parth agreed to grade the remaining final perspectives for Josef's and Taly's students as they come in, before 6 PM Thursday (Parth, Dec 8)
 - [x] 2026-12-08 — Your response to Deloitte shared with Carrie Rogers; Carrie: "Thank you!" (Dec 8)
 - [x] 2026-12-08 — Alan Beck added you to the list for the grants-management intake form (Dec 8)
